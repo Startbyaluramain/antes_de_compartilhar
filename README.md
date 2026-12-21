@@ -1,8 +1,6 @@
 # Antes de compartilhar
 
-Simulação educacional para o 9º ano (Educação Midiática e IA, Aula 4). Site estático: HTML, CSS e JavaScript, sem servidor nem serviços externos.
-
-Este arquivo é para o professor. Ele contém informações que antecipam a investigação.
+Simulação educacional EFAF (Educação Midiática e IA, Aula 4). Site estático: HTML, CSS e JavaScript, sem servidor nem serviços externos.
 
 ## Estrutura
 
